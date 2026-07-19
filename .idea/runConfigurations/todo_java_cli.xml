@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="todo-java-cli" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="org.danielcarter.Main" />
+    <module name="todo-java-cli" />
+    <option name="PROGRAM_PARAMETERS" value="delete 4" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
